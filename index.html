@@ -151,20 +151,35 @@
         document.getElementById(id).classList.toggle('visible');
       }
 
+      var PREGUNTA_PORQUE = '¿Por qué este poema?';
+      var PREGUNTA_CATARSIS = 'Catarsis';
+
       var contenedor = document.getElementById('contenedor-poemas');
       for (var i = 0; i < poemas.length; i++) {
         var d = poemas[i];
         var cuerpoId = 'cuerpo-' + i;
         var expId = 'exp-' + i;
+        var catId = 'cat-' + i;
+
+        var catarsisHTML = d.catarsis
+          ? '<span class="toggle-link" onclick="toggleId(\'' + catId + '\')">' + PREGUNTA_CATARSIS + '</span>' +
+            '<div class="explicacion oculto" id="' + catId + '">' + d.catarsis + '</div>'
+          : '';
+
+        var porqueHTML = d.porque
+          ? '<span class="toggle-link" onclick="toggleId(\'' + expId + '\')">' + PREGUNTA_PORQUE + '</span>' +
+            '<div class="explicacion oculto" id="' + expId + '">' + d.porque + '</div>'
+          : '';
+
         var div = document.createElement('div');
         div.className = 'poema';
         div.innerHTML =
           '<span class="titulopoema" onclick="toggleId(\'' + cuerpoId + '\')">' + d.titulo + '</span>' +
           '<div class="oculto" id="' + cuerpoId + '">' +
+            catarsisHTML +
             '<p>' + d.poema + '</p>' +
             '<p class="autor">' + d.autor + '</p>' +
-            '<span class="toggle-link" onclick="toggleId(\'' + expId + '\')">' + d.pregunta + '</span>' +
-            '<div class="explicacion oculto" id="' + expId + '">' + d.porque + '</div>' +
+            porqueHTML +
           '</div>';
         contenedor.appendChild(div);
       }
