@@ -389,6 +389,69 @@ var poemas = [
             que llena cada rincón de cada corazón.`,
           autor: "— Rainiero López Vargas 24/5/2026",
           porque: "Me he dado cuenta del valor que tienen. Y es una cosa común en todos los seres humanos, es universal."
+        },
+        {
+          titulo: "Abrazo II",
+          catarsis: `
+            No me acosumbro a que lo idealizado se realice
+            ¿Cómo se va a hacer realidad de un día para otro lo que llevo soñando años?
+            No es por infravalorarme, pero no puedo tener un buen karma actualmente
+            Es imposible que me merezca esto, aunque lo agradezco
+            Pero huele a trampa del universo pa joderme la vida
+            El Diablo en mi derecha no me quiere dejar caer en la trampa
+            Pero el Ángel a la izquierda me dice que no me preocupe
+            Qué cojones hago?
+            Quiero confiar, me lo merezco, pero me cuesta
+            La experiencia me lleva a cortar por lo sano
+            Pero si no pruebo no descubro
+            De hecho la experiencia me dice que la incertidumbre es mucho peor que cualquier otra cosa
+            Todos los caminos llevan a Roma entonces
+            Seguiré como hasta ahora`,
+          poema: `
+            Ni seis meses sin tí.
+            Supongo que nunca podré olvidarte.
+            Sobre todo despues de tanto darte,
+            y de todo lo que contigo aprendí
+            
+            Odio que ya te escribí
+            porque es ahora que empiezo a amarte.
+            Y no es que quisiera odiarte
+            pero ahora vivo lo que entonces sentí.
+            
+            Ahora que te tengo dudo
+            de tí, de lo que dices,
+            de lo que haces por mí,
+            de lo que eres.
+            Porque ahora me pareces mundano,
+            mero, insignificante,
+            vacío, impuro.
+            Todo tu poder se desvanece
+            entre mis brazos, noche fría;
+            si no te busco y te encuentro.
+            Mi deseo te hacía volar
+            pero tu multiplicidad me aleja
+            al ritmo de una canción que quiero bailar.
+            Eres sin duda lo que de tí dije,
+            pero eres tambien un arma
+            y un vulgar y falso gesto.
+            Mi problema no es contigo,
+            sino con quienes te usan mal.
+            Pero eso no dejas de ser tú:
+            lo que otros hacen contigo.
+            
+            Te doy las gracias porque me has abierto puertas,
+            entre ellas los ojos y el alma.
+            Me has hecho poder diferenciar a las personas,
+            demostrarles aprecio y odio,
+            y verdaderamente ver lo que son.
+            
+            Pero te tengo que pedir un favor.
+            Necesito distanciarme de tí un tiempo.
+            Llevo días abrumado por tu culpa y necesito respirar.
+            Sin embargo te quiero tanto que en cuanto vuelva a tenerte no te voy a soltar.
+            Y para mi desgracia creo que eso ya sé cuando va a pasar.`,
+          autor: "— Rainiero López Vargas 06/12/2026",
+          porque: "De la nada la vivencia cambia lo que significan los universales..."
         }
         /*
         Para añadir poemas:
