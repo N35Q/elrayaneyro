@@ -92,6 +92,7 @@
         margin-top: 10px;
         font-size: 0.95em;
         color: #333;
+        white-space: pre-line;
       }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -161,14 +162,14 @@
         var expId = 'exp-' + i;
         var catId = 'cat-' + i;
 
-        var catarsisHTML = d.catarsis
+        var catarsisHTML = (d.catarsis && d.catarsis.trim())
           ? '<span class="toggle-link" onclick="toggleId(\'' + catId + '\')">' + PREGUNTA_CATARSIS + '</span>' +
-            '<div class="explicacion oculto" id="' + catId + '">' + d.catarsis + '</div>'
+            '<div class="explicacion oculto" id="' + catId + '">' + d.catarsis.trim() + '</div>'
           : '';
 
-        var porqueHTML = d.porque
+        var porqueHTML = (d.porque && d.porque.trim())
           ? '<span class="toggle-link" onclick="toggleId(\'' + expId + '\')">' + PREGUNTA_PORQUE + '</span>' +
-            '<div class="explicacion oculto" id="' + expId + '">' + d.porque + '</div>'
+            '<div class="explicacion oculto" id="' + expId + '">' + d.porque.trim() + '</div>'
           : '';
 
         var div = document.createElement('div');
