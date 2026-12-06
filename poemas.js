@@ -1,7 +1,7 @@
-
-      var poemas = [
+var poemas = [
         {
           titulo: "Un soneto me manda hacer Violante",
+          catarsis: "",
           poema: `
             Un soneto me manda hacer Violante,
             que en mi vida me he visto en tal aprieto;
@@ -21,11 +21,11 @@
             que estoy los trece versos acabando;
             contad si son catorce, y está hecho.`,
           autor: "— Lope de Vega",
-          pregunta: "¿Por qué este poema?",
           porque: "Este poema es el primero que leí siendo algo consciente. Me mandaron a comentar o analizar un poema con 12 años y escogí este. Desde entonces, el soneto es mi estilo de poema favorito y al que accedo siempre como primera opción."
         },
         {
           titulo: "Oda nº1",
+          catarsis: "",
           poema: `
             En un ruidoso pasillo acabó
             lo que bonito estuvo siendo y era,
@@ -45,11 +45,11 @@
             Olivares posee un brillo mágico
             y es el que une nuestros corazones.`,
           autor: "— Rainiero López Vargas 9/4/2025",
-          pregunta: "¿Por qué este poema?",
           porque: "Esto lo hice a modo de oda al viaje que hice a Eastbourne. La simplicidad que posee para mi nivel en ese momento se debió a la falta de recursos tales como tiempo, internet para referencias o simplemente un diccionario. Esta carencia se debe a su vez al hecho de que lo escribí estando montado en el avión. Me hubiera dado tiempo a mejorarlo un poco, pero me mareé y lo dejé así."
         },
         {
           titulo: "Plan B",
+          catarsis: "",
           poema: `
             Con este título uno se espera
             que esto vaya de encontrar otra forma
@@ -94,11 +94,11 @@
             Cirios que me guían entre nieve y azahares
             a un corazón en el corazón de Olivares`,
           autor: "— Rainiero López Vargas 13/3/2026",
-          pregunta: "¿Por qué este poema?",
           porque: "La importancia de este poema no es ni más ni menos que por ser el primero que he recitado a la persona a la que va dirigido. Lo escribí en clases de matemáticas y en mi casa. La primera parte, abstracta, parece una absurda explicación del título, pero refleja más que eso. la segunda es orientada al 100% al objetivo del poema: demostrar mi amor."
         },
         {
           titulo: "B(/(missing)N)",
+          catarsis: "",
           poema: `
             Claro que siento.
             Claro que quiero.
@@ -167,11 +167,11 @@
             solo puede subir.
             Iluso de mí, ¿no?`,
           autor: "— Rainiero López Vargas 17/4/2026",
-          pregunta: "¿Por qué este poema?",
           porque: "Simplemente es el primero que hago sin rima. Escribiendo sentimientos, sin intentar aplicarles una formula ni insertarlos en un marco."
         },
         {
           titulo: "Tú.",
+          catarsis: "",
           poema: `
             Si yo fuera Eladio Carrión,
             te diría que me gustas natural.
@@ -227,11 +227,11 @@
             Y lo que ves no es el por qué, que es la verdad;
             verdad tuya que me gusta: por qué.`,
           autor: "— Rainiero López Vargas 9/4/2026",
-          pregunta: "¿Por qué este poema?",
           porque: "No tiene un por qué como los otros. Es uno más. Pero unos más que no debe ser recordado como 'uno más'. (Curiosamente, coincide con la fecha de la Oda nº1)."
         },
         {
           titulo: "Luces y sombras",
+          catarsis: "",
           poema: `
             El amor ciego
             no produce ceguera;
@@ -306,11 +306,11 @@
             lo bello y lo bueno.
             Pero saca lo puro, mejor y más bello.`,
           autor: "— Rainiero López Vargas 13/4/2026",
-          pregunta: "¿Por qué este poema?",
           porque: "Alegoría. Simple, completa, detallada. Sin terminar, pero con punto y final."
         },
         {
           titulo: "Porque.",
+          catarsis: "",
           poema: `
             ¿Por qué todo cambia en un momento?
             ¿Por qué se pasa del entusiasmo al aburrimiento?
@@ -321,11 +321,11 @@
             ¿Por qué, si somos amigos y lo seremos,
             te vuelves mala y fría como el hielo?`,
           autor: "— Rainiero López Vargas 13/4/2026",
-          pregunta: "¿Por qué este poema?",
           porque: "No sé. Drama existencial."
         },
         {
           titulo: "Mi droga.",
+          catarsis: "",
           poema: `
             El río del amor,
             que por mis venas fluye,
@@ -356,11 +356,11 @@
             que sea duradero
             y que sea verdadero`,
           autor: "— Rainiero López Vargas 15/4/2026",
-          pregunta: "¿Por qué este poema?",
           porque: "Cuando lo terminé me recordó a LA DROGA de Bad Bunny, de ahí el nombre."
         },
         {
           titulo: "Abrazo",
+          catarsis: "",
           poema: `
             Usado a nivel global;
             culturas occidentales asiáticas y africanas.
@@ -388,7 +388,6 @@
             que no deja nada por decir ni escuchar,
             que llena cada rincón de cada corazón.`,
           autor: "— Rainiero López Vargas 24/5/2026",
-          pregunta: "¿Por qué este poema?",
           porque: "Me he dado cuenta del valor que tienen. Y es una cosa común en todos los seres humanos, es universal."
         }
         /*
@@ -398,13 +397,13 @@
         y sería
         {
         titulo: "Título del poema",
+        catarsis: "",
         poema: `
           Verso uno
           verso 2
           
           verso 3`,
         autor: "— Nombre, fecha",
-         pregunta: "¿Por qué este poema?",
          porque: "Explicación personal..."
         }
         */
